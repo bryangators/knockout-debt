@@ -1,0 +1,20 @@
+{
+  "name": "knockout-debt",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "app",
+    "backend",
+    "shared"
+  ],
+  "scripts": {
+    "dev:app": "bun --filter app dev",
+    "dev:backend": "bun --filter backend dev",
+    "build:app": "bun --filter app build",
+    "build:backend": "bun --filter backend build",
+    "install:all": "bun install"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@knockout/backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "echo 'Backend dev mode - configure with AWS SAM or CDK'",
+    "build": "bun build",
+    "deploy": "echo 'Deploy to AWS'",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@knockout/shared": "workspace:*",
+    "aws-sdk": "^2.1543.0"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.133",
+    "typescript": "^5.3.3"
+  }
+}
